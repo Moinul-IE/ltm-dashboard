@@ -1,0 +1,6 @@
+Item,SKU,StockLevel,ReorderPoint,Supplier,LeadTimeDays,Date
+Cotton Fabric Roll,CTFR001,120,50,Laksamana Mills,7,2025-03-31
+Silk Fabric Roll,SLFK002,40,30,Silk Source,14,2025-03-31
+Denim Fabric Roll,DNFM003,80,40,Denim Co,10,2025-03-31
+Polyester Yarn,PLYR004,200,100,Poly Suppliers,5,2025-03-31
+Wool Yarn,WLYN005,25,20,Wool House,20,2025-03-31
